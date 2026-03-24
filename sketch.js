@@ -67,7 +67,7 @@ const GRAVITY = 10;
 
 //Debug Settings
 const MOON_GRAVITY = 2; // lower gravity for floaty movement
-const SPEED_PRESETS = [1, 1.5, 2]; // different speed presets for testing
+const SPEED_PRESETS = [1, 1.5, 3]; // different speed presets for testing
 const SPEED_LABELS = ["Slow", "Default", "Fast"];
 let currentSpeedIndex = 1; // start with the default speed preset
 let moveSpeed = SPEED_PRESETS[currentSpeedIndex]; // current movement speed
